@@ -1,5 +1,5 @@
 {
-  "name": "cursor-chat-history-mcp",
+  "name": "@iflow-mcp/vltansky-cursor-conversations-mcp",
   "version": "0.2.1",
   "description": "MCP server that provides AI assistants access to Cursor chat history for analysis and insights",
   "type": "module",
